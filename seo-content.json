@@ -1,0 +1,69 @@
+{
+  "origin": "https://busstopnearme.pages.dev",
+  "siteName": "Bus Stops Near Me",
+  "slug": "bus-stop-route-and-passenger-guide",
+  "categoryLabel": "bus stop",
+  "kicker": "Local bus travel",
+  "title": "Finding a Bus Stop Near You: Routes, Live Timings and Passenger Safety Checks",
+  "description": "Plan a bus journey with checks for route numbers, direction, stop names, service updates, accessibility and safe boarding.",
+  "intro": "A bus stop map pin helps identify a pickup point, but it does not confirm which buses are running or whether a route has changed. Check the transport operator's current route information and verify the direction before boarding.",
+  "guideCardTitle": "Bus stop guide: routes, direction and safe boarding",
+  "guideCardDescription": "Check the stop name, route direction and service information before starting a journey.",
+  "sections": [
+    {
+      "heading": "Confirm the route and direction",
+      "body": "The same road may have stops for opposite directions, express services or different route patterns. Check the stop name, route number and destination shown on the bus or operator app. If a stop has moved for roadworks or events, follow official temporary notices instead of assuming the map pin is exact.",
+      "points": [
+        "Confirm the route number and destination display.",
+        "Check the correct side of the road and direction.",
+        "Look for stop name or code on the operator's route list.",
+        "Allow extra time for service changes or diversions."
+      ]
+    },
+    {
+      "heading": "Use live information carefully",
+      "body": "Live arrival estimates depend on operator data and may be unavailable or delayed. A general directory listing cannot guarantee that a bus is running, on time or stopping at a particular pole. Check the official city or state transport operator for current service alerts and route changes.",
+      "points": [
+        "Use the official bus operator's timetable or app where available.",
+        "Treat arrival estimates as guidance, not a guarantee.",
+        "Check public holiday and late-night service changes.",
+        "Keep an alternative route for time-critical journeys."
+      ]
+    },
+    {
+      "heading": "Board safely and plan accessibility",
+      "body": "Wait in a safe designated area and do not stand in the roadway to flag a bus. Use marked pedestrian crossings where available. If you need a low-floor bus, wheelchair access or assistance, confirm the operator's accessible service arrangements; a stop location alone does not confirm accessible boarding.",
+      "points": [
+        "Wait away from moving traffic and keep children close.",
+        "Use designated crossings to reach the stop.",
+        "Check accessible service options with the operator.",
+        "Keep valuables secure and hold on when boarding or alighting."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a bus stop listing show live bus arrival times?",
+      "a": "Not unless the directory is connected to a current operator feed. Use the official city or state bus operator's service information for live arrivals where offered."
+    },
+    {
+      "q": "How do I know which side of the road the bus stops on?",
+      "a": "Check the stop direction, route destination and operator route map. Stops on opposite sides can serve different directions."
+    },
+    {
+      "q": "Can I rely on a map pin for a temporary bus stop?",
+      "a": "Roadworks and events can move stops. Check the operator's current notice and follow local signage."
+    },
+    {
+      "q": "How can I check whether a bus stop is accessible?",
+      "a": "Confirm the vehicle and stop accessibility with the transport operator. A map location alone does not verify ramps, kerbs or low-floor bus service."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ministry of Housing and Urban Affairs",
+      "url": "https://mohua.gov.in/",
+      "note": "Urban transport policy and city programme information; check the local operator for routes."
+    }
+  ]
+}
