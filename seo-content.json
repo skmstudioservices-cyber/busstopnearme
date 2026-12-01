@@ -65,5 +65,66 @@
       "url": "https://mohua.gov.in/",
       "note": "Urban transport policy and city programme information; check the local operator for routes."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "bus-stop-route-direction-and-boarding-guide",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "bus stop",
+      "title": "Finding the Right Bus Stop: Route Direction, Boarding and Accessibility",
+      "description": "A route-planning guide to checking the correct bus stop, travel direction, service information, accessibility and safe boarding.",
+      "intro": "The nearest bus stop is not always the right stop for your destination. Check the route number, direction of travel and service information before crossing a road or waiting. A map pin may show a stop location without proving that a particular bus currently serves it.",
+      "sections": [
+        {
+          "heading": "Match the stop to the route and direction",
+          "body": "Opposite sides of a road can serve different directions, and nearby stops may have similar names. Confirm the route number, destination sign and direction before boarding. Use the local transport operator's official route information where available, especially when a route changes or diversions are active.",
+          "points": [
+            "Check the route number and destination shown on the bus.",
+            "Verify which side of the road serves your direction.",
+            "Use official transport information for diversions or route changes."
+          ]
+        },
+        {
+          "heading": "Check service times and accessibility",
+          "body": "A stop pin does not provide a live arrival guarantee. Timetables and frequency can vary by day, traffic, weather and service disruption. If you need a ramp, low-floor bus or other assistance, check local operator information and look for accessible boarding facilities at the stop.",
+          "points": [
+            "Treat map locations as orientation, not real-time arrival data.",
+            "Confirm service information through the local operator.",
+            "Check curb access, shelter and safe boarding space where needed."
+          ]
+        },
+        {
+          "heading": "Wait and board safely",
+          "body": "Wait in the designated area, stay clear of traffic and allow passengers to exit before boarding. Use a marked crossing rather than crossing between vehicles. Keep children close and belongings secure, and ask the driver or conductor if the destination or route is unclear.",
+          "points": [
+            "Wait away from the carriageway and board only when the bus stops.",
+            "Allow passengers to exit before entering.",
+            "Ask the operator to confirm the route if the display is unclear."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does the nearest bus stop serve every bus route?",
+          "a": "No. Stops are route- and direction-specific. Check the stop sign and the local operator's route information."
+        },
+        {
+          "q": "Can a map show live bus arrival times?",
+          "a": "Only when it is connected to a verified live transit feed. A map pin alone cannot confirm a bus's arrival."
+        },
+        {
+          "q": "How do I find the correct side of the road?",
+          "a": "Check the route direction and destination sign, then verify the stop serving that direction before crossing."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ministry of Housing and Urban Affairs",
+          "url": "https://mohua.gov.in/",
+          "note": "Urban transport policy and city programme information; check the local operator for routes."
+        }
+      ]
+    }
   ]
 }
